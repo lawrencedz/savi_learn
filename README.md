@@ -26,7 +26,7 @@ The library is model-agnostic: predictions can come from random forests, linear 
 For development:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/savi-learn.git
+git clone https://github.com/lawrencedz/savi-learn.git
 cd savi-learn
 pip install -e .
 ```
