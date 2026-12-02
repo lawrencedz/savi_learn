@@ -1,0 +1,10 @@
+dataset,model,method,time,test_step,event,log_e_value,rolling_50_coverage
+Electricity,Naive last value,Fixed absolute,2010-10-19 08:00:00,94,FIRST ALARM,3.3370894477795634,0.7
+Electricity,Ridge,Fixed absolute,2010-10-18 18:00:00,80,FIRST ALARM,3.2475842737551184,0.74
+Electricity,Random Forest,Fixed absolute,2010-10-18 19:00:00,81,FIRST ALARM,3.176315273514448,0.74
+Electricity,Random Forest,Fixed absolute,2010-10-19 07:00:00,93,later e-value re-entry,3.408731644382514,0.72
+Electricity,Gradient Boosting,Fixed absolute,2010-10-18 21:00:00,83,FIRST ALARM,3.035349783305631,0.72
+Electricity,Gradient Boosting,Fixed absolute,2010-10-19 10:00:00,96,later e-value re-entry,3.1953200242672666,0.72
+Electricity,Gradient Boosting,Fixed absolute,2010-10-20 13:00:00,123,later e-value re-entry,3.4461455915695764,0.76
+Wikipedia,Random Forest,Fixed absolute,2016-10-23 00:00:00,10,FIRST ALARM,3.3636133474906713,
+Wikipedia,Gradient Boosting,Fixed absolute,2016-10-22 00:00:00,9,FIRST ALARM,3.438889204185458,

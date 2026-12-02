@@ -35,6 +35,26 @@ from .simulation import (
     simulate_savi_operating_characteristics,
 )
 
+from .polynomial import (
+    PolyFactor,
+    PolynomialFit,
+    RateEstimate,
+    evaluate_rate,
+    fit_polynomial,
+    monitor_fixed_factors,
+    optimal_poly_rate,
+    validate_polynomial,
+)
+
+from .prediction import (
+    OverscalePrediction,
+    PredictionDomainError,
+    RateCurve,
+    accumulated_evidence,
+    predict_overscale,
+    predict_overscale_ratio,
+)
+
 
 __all__ = [
     "absolute_residual_scores",
@@ -55,4 +75,18 @@ __all__ = [
     "savi_undercoverage_monitor",
     "simulate_savi_operating_characteristics",
     "simulate_savi_grid",
+    "PolyFactor",
+    "PolynomialFit",
+    "RateEstimate",
+    "evaluate_rate",
+    "fit_polynomial",
+    "monitor_fixed_factors",
+    "optimal_poly_rate",
+    "validate_polynomial",
+    "OverscalePrediction",
+    "PredictionDomainError",
+    "RateCurve",
+    "accumulated_evidence",
+    "predict_overscale",
+    "predict_overscale_ratio",
 ]

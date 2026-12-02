@@ -58,3 +58,4 @@ data/cache/
 # Model files if generated locally
 *.pkl
 *.joblib
+/examples/aci_savi_research/data/web-traffic-time-series-forecasting.zip
